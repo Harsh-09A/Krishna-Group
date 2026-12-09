@@ -4556,6 +4556,7 @@ label {
 .footer-contact p {
   margin-bottom: 15px;
   color: var(--tg-silver);
+  text-transform: uppercase;
 }
 
 .footer-contact .list-wrap li a {
